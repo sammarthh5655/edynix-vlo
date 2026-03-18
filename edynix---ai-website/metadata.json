@@ -1,0 +1,5 @@
+{
+  "name": "Edynix - AI Website",
+  "description": "Automatically detect kills in Valorant gameplay and generate clips.",
+  "requestFramePermissions": []
+}
